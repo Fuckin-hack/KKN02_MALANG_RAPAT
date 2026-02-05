@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Produk UMKM berkualitas dari Desa Malang Rapat - Pisang Sale, Epok-Epok, Bakso, dan berbagai produk lokal lainnya">
+    <title>Produk UMKM - Desa Malang Rapat</title>
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="produk.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <nav>
+            <div class="logo">UMKM DESA MALANG RAPAT</div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="index.html#tentang">Tentang</a></li>
+                <li><a href="produk.html" class="active">Produk</a></li>
+                <li><a href="index.html#umkm">UMKM Tersedia</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="products-hero">
+        <div class="hero-content">
+            <h1>Produk UMKM Desa Malang Rapat</h1>
+            <p>Dukung produk lokal berkualitas dari masyarakat Desa Malang Rapat</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="produk">
+        <h2>Produk Unggulan</h2>
+        <p style="color: var(--gray); font-size: 1.15rem; max-width: 700px; margin: 0 auto 1rem;">
+            Produk berkualitas dari UMKM lokal Desa Malang Rapat yang siap memenuhi kebutuhan Anda
+        </p>
+
+        <div class="products-grid">
+            <!-- Product 1: Pisang Sale -->
+            <div class="product-card">
+                <div class="product-badge">Best Seller</div>
+                <img src="Logo Niken Sale Pisang.png" alt="Keripik Pisang" class="product-image">
+                <div class="product-content">
+                    <div class="product-category">Makanan Ringan</div>
+                    <h3 class="product-title">Pisang Sale Premium</h3>
+                    <p class="product-description">
+                        Pisang sale renyah dengan berbagai varian rasa, dibuat dari pisang pilihan berkualitas tinggi oleh UMKM lokal Desa Malang Rapat.
+                    </p>
+                    
+                    <!-- Collapsible Details -->
+                    <button class="detail-toggle" onclick="toggleDetails(this)">
+                        <i class="fas fa-chevron-down"></i> Lihat Detail Lengkap
+                    </button>
+                    
+                    <div class="product-details">
+                        <div class="detail-section">
+                            <h4><i class="fas fa-list"></i> Komposisi:</h4>
+                            <p>Pisang awak, pisang ambon, tepung beras, minyak goreng, garam, dan vanili.</p>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h4><i class="fas fa-certificate"></i> Pengolahan:</h4>
+                            <p>Proses awal pembuatan pisang sale pertama pisang diperam terlebih dahulu, setelah itu dipotong untuk pisang ambon dan diserut untuk pisang awak, kemudian pisangnya dijemur selama 3 hari atau hingga kering karena jika tidak dikeringkan kandungan air akan membuat pisang menjadi gampang tengik. Ketiga, setelah pisang kering kemudian dibaluri dengan tepung menyerupai adonan peyek lalu digoreng.</p>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h4><i class="fas fa-map-marker-alt"></i> Lokasi Produksi:</h4>
+                            <p>Ibu Niken - Desa Malang Rapat, RT 02/RW 02 Bintan Kepulauan Riau</p>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h4><i class="fas fa-info-circle"></i> Varian Rasa:</h4>
+                            <ul class="variant-list">
+                                <li>Ambon</li>
+                                <li>Awak</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <a href="#kontak" class="product-btn">
+                        <i class="fas fa-phone"></i>
+                        <span>Nomor Penjual</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 2: Epok-Epok -->
+            <div class="product-card">
+                <div class="product-badge">New</div>
+                <img src="Logo Epok Epok Rohana Rohani.png" alt="Epok-Epok" class="product-image">
+                <div class="product-content">
+                    <div class="product-category">Oleh-oleh Khas</div>
+                    <h3 class="product-title">Epok-Epok</h3>
+                    <p class="product-description">
+                        Epok-epok dengan cita rasa autentik, dibuat dari bahan pilihan dan resep turun temurun masyarakat Desa Malang Rapat.
+                    </p>
+                    
+                    <!-- Collapsible Details -->
+                    <button class="detail-toggle" onclick="toggleDetails(this)">
+                        <i class="fas fa-chevron-down"></i> Lihat Detail Lengkap
+                    </button>
+                    
+                    <div class="product-details">
+                        <div class="detail-section">
+                            <h4><i class="fas fa-list"></i> Komposisi:</h4>
+                            <p>Tepung terigu, margarin, telur, minyak goreng, air, kentang, ikan, serundeng, dan bumbu pelengkap.</p>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h4><i class="fas fa-certificate"></i> Pengolahan:</h4>
+                            <p>Langkah awal, lelehkan margarin kemudian tuangkan ke wadah yang sudah dicampur tepung terigu, margarin, dan bumbu pelengkap. Aduk rata dan uleni adonan sembari diberikan air hingga adonan kalis. Setelah kalis giling pipih adonan kemudian dan diberikan isian setelah itu digoreng.</p>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h4><i class="fas fa-map-marker-alt"></i> Lokasi Produksi:</h4>
+                            <p>Ibu Rina Tati - Jl. Pantai Trikora KM 43, KP Sei Angus, Desa Malang Rapat</p>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h4><i class="fas fa-info-circle"></i> Varian Rasa:</h4>
+                            <ul class="variant-list">
+                                <li>Kentang</li>
+                                <li>Serundeng</li>
+                                <li>Ikan</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <a href="#kontak" class="product-btn">
+                        <i class="fas fa-phone"></i>
+                        <span>Nomor Penjual</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 3: Bakso -->
+            <div class="product-card">
+                <div class="product-badge">Popular</div>
+                <img src="bakso.jpeg" alt="Makanan Mak Noni" class="product-image">
+                <div class="product-content">
+                    <div class="product-category">Makanan</div>
+                    <h3 class="product-title">Bakso Daging Mak Noni</h3>
+                    <p class="product-description">
+                        Bakso dengan perpaduan yang pas, cocok untuk teman makan dan oleh-oleh khas dari Desa Malang Rapat.
+                    </p>
+                    
+                    <!-- Collapsible Details -->
+                    <button class="detail-toggle" onclick="toggleDetails(this)">
+                        <i class="fas fa-chevron-down"></i> Lihat Detail Lengkap
+                    </button>
+                    
+                    <div class="product-details">
+                        <div class="detail-section">
+                            <h4><i class="fas fa-list"></i> Komposisi:</h4>
+                            <p>Bihun, kaldu, air, minyak goreng, bumbu pelengkap, toge, ayam dan ceker, daun sop, jeruk nipis, ikan tamban, tepung tapioka, sagu, dan air.</p>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h4><i class="fas fa-certificate"></i> Pengolahan:</h4>
+                            <p>Soto ayam dibuat dengan merebus ayam hingga empuk untuk menghasilkan kaldu, kemudian ayam digoreng dan disuwir, bumbu halus ditumis lalu dimasukan kedalam kaldu dan disajikan dengan bihun, toge, serta suwiran ayam. Bakso ikan dibuat dari ikan tamban yang dihaluskan, dicampur tepung tapioka dan bumbu, dibentuk bulat, lalu direbus dan disajikan bersama mie instan. Mie ayam dibuat dengan menumis bumbu halus hingga harum, memasukan ayam, menambahkan air, kecap, dan bumbu hingga matang, lalu disajikan dengan mie instan rebus. Lakse dibuat dari adonan tepung sagu dan air yang dicetak menjadi mie, kemudian disajikan dengan kuah dari rebusan ikan tamban berbumbu. Bubur dibuat dengan memasak nasi menggunakan air kaldu dan bumbu hingga menjadi bubur, lalu disajikan dengan topping ayam goreng dan kerupuk.</p>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h4><i class="fas fa-map-marker-alt"></i> Lokasi Produksi:</h4>
+                            <p>Buk Zaini - KP Pemungkiman, Desa Malang Rapat</p>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h4><i class="fas fa-fire"></i> Kategori Makanan:</h4>
+                            <ul class="variant-list">
+                                <li>Soto Ayam</li>
+                                <li>Bakso Ikan</li>
+                                <li>Mie Ayam</li>
+                                <li>Lakse</li>
+                                <li>Bubur</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <a href="#kontak" class="product-btn">
+                        <i class="fas fa-phone"></i>
+                        <span>Nomor Penjual</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Product 4: Kue Tradisional -->
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1516594798947-e65505dbb29d?w=600" alt="Kue Tradisional" class="product-image">
+                <div class="product-content">
+                    <div class="product-category">Kue & Kering</div>
+                    <h3 class="product-title">Paket Kue Tradisional</h3>
+                    <p class="product-description">
+                        Paket lengkap kue tradisional dengan berbagai jenis seperti lemang, bingka, dan kue lapis khas daerah, cocok untuk acara dan oleh-oleh.
+                    </p>
+                    
+                    <!-- Collapsible Details -->
+                    <button class="detail-toggle" onclick="toggleDetails(this)">
+                        <i class="fas fa-chevron-down"></i> Lihat Detail Lengkap
+                    </button>
+                    
+                    <div class="product-details">
+                        <div class="detail-section">
+                            <h4><i class="fas fa-list"></i> Komposisi:</h4>
+                            <p>Tepung beras, santan kelapa, gula pasir, telur, dan pewarna makanan alami.</p>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h4><i class="fas fa-certificate"></i> Status Halal:</h4>
+                            <p class="halal-badge"><i class="fas fa-check-circle"></i> Halal & Aman Dikonsumsi</p>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h4><i class="fas fa-map-marker-alt"></i> Lokasi Produksi:</h4>
+                            <p>Ibu Kartini - Jl. Mesjid RT 04/RW 02, Desa Malang Rapat, Kec. Rangsang, Kab. Kepulauan Meranti</p>
+                        </div>
+                        
+                        <div class="detail-section">
+                            <h4><i class="fas fa-birthday-cake"></i> Jenis Kue dalam Paket:</h4>
+                            <ul class="variant-list">
+                                <li>Kue Lapis Legit</li>
+                                <li>Bingka Bakar</li>
+                                <li>Lemang Tradisional</li>
+                                <li>Kue Sagu</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <a href="#kontak" class="product-btn">
+                        <i class="fas fa-phone"></i>
+                        <span>Nomor Penjual</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <h2 style="color: var(--accent);">Keunggulan UMKM Kami</h2>
+        <p style="color: rgba(255,255,255,0.9); font-size: 1.15rem; max-width: 700px; margin: 0 auto;">
+            Komitmen kami adalah mendukung produk lokal berkualitas dengan pelayanan terbaik untuk kepuasan pelanggan
+        </p>
+        
+        <div class="features-grid">
+            <div class="feature-box">
+                <div class="feature-icon">
+                    <i class="fas fa-seedling"></i>
+                </div>
+                <h3>Produk Lokal Berkualitas</h3>
+                <p>Semua produk berasal dari UMKM lokal Desa Malang Rapat dengan kualitas terjamin dan harga terjangkau</p>
+            </div>
+
+            <div class="feature-box">
+                <div class="feature-icon">
+                    <i class="fas fa-shipping-fast"></i>
+                </div>
+                <h3>Tersedia</h3>
+                <p>Tersedia kapan saja, Hubungi penjual</p>
+            </div>
+
+            <div class="feature-box">
+                <div class="feature-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3>Mendukung Ekonomi Lokal</h3>
+                <p>Setiap pembelian Anda turut membantu mengembangkan perekonomian masyarakat Desa Malang Rapat</p>
+            </div>
+
+            <div class="feature-box">
+                <div class="feature-icon">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+                <h3>Konsultasi & Pemesanan Mudah</h3>
+                <p>Hubungi kami via WhatsApp untuk konsultasi produk dan pemesanan yang praktis dan cepat</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontak" class="kontak">
+        <h2>Hubungi Kami</h2>
+        <p>Tertarik dengan produk UMKM Desa Malang Rapat? Hubungi kami untuk informasi lebih lanjut atau pemesanan</p>
+        <div class="kontak-info">
+            <p><i class="fas fa-envelope"></i> khairul250404@gmail.com</p>
+            <p><i class="fas fa-phone"></i> 0823-8623-2326</p>
+            <p><i class="fab fa-whatsapp"></i> WhatsApp: 0823-8623-2326</p>
+        </div>
+        <a href="https://wa.me/6282386232326?text=Halo,%20saya%20tertarik%20dengan%20produk%20UMKM%20Desa%20Malang%20Rapat" 
+           class="btn whatsapp-btn" 
+           target="_blank"
+           rel="noopener noreferrer">
+            <i class="fab fa-whatsapp"></i> Chat via WhatsApp
+        </a>
+    </section>
+
+    <!-- Modal Contact -->
+    <div class="modal-overlay">
+        <div class="modal-container contact-modal">
+            <div class="modal-header">
+                <button class="modal-close" aria-label="Tutup Modal">
+                    <i class="fas fa-times"></i>
+                </button>
+                <h2>Hubungi Kami</h2>
+                <div class="underline"></div>
+                <p>Tertarik dengan produk UMKM Desa Malang Rapat? Hubungi kami untuk informasi lebih lanjut atau pemesanan</p>
+            </div>
+            
+            <div class="modal-body">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Email</h3>
+                            <a href="mailto:khairul250404@gmail.com">khairul250404@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>Telepon</h3>
+                            <a href="tel:082386232326">0823-8623-2326</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h3>WhatsApp</h3>
+                            <a href="https://wa.me/6282386232326" target="_blank">0823-8623-2326</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="https://wa.me/6282386232326?text=Halo,%20saya%20tertarik%20dengan%20produk%20UMKM%20Desa%20Malang%20Rapat" 
+                   class="whatsapp-btn" 
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>Chat via WhatsApp</span>
+                </a>
+            </div>
+            
+            <div class="modal-footer">
+                <p>Kami siap melayani Anda dengan cepat dan ramah</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>UMKM Desa Malang Rapat</h4>
+                <p style="color: rgba(255,255,255,0.9); line-height: 1.8;">
+                    Dukung produk lokal Desa Malang Rapat melalui KKN UMRAH Kelompok 2 Tahun 2026. Bersama membangun desa yang lebih maju.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="produk.html">Produk</a></li>
+                    <li><a href="index.html#tentang">Tentang</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Kategori Produk</h4>
+                <ul>
+                    <li><a href="#produk">Makanan & Minuman</a></li>
+                    <li><a href="#produk">Oleh-oleh Khas</a></li>
+                    <li><a href="#produk">Kerajinan Tangan</a></li>
+                    <li><a href="#produk">Produk Alami</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Hubungi Kami</h4>
+                <div class="social-icons">
+                    <a href="https://wa.me/6282386232326" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://instagram.com/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="mailto:khairul250404@gmail.com" target="_blank" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mahasiswa KKN UMRAH Kelompok 2 Desa Malang Rapat. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="produk.js"></script>
+</body>
+</html>
